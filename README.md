@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.jpg" alt="Lain — C++20, Python, Win32/D3D11, Next.js" width="100%" />
+  <img src="./assets/banner.gif" alt="Lain — C++20, Python, Win32/D3D11, Next.js" width="100%" />
 </div>
 
 <br/>
@@ -34,9 +34,25 @@
   <img src="./assets/building-titlebar.svg" alt="Currently Building" width="720" />
 </div>
 
-<div align="center">
+**RIGGUARD** — native Win32 checker for FiveM identity verification. Statically linked,
+admin manifest, `.text` SHA-256 self-pin. It reads the machine, assembles evidence, and
+returns a signed report.
 
-<img src="./assets/pixel-project.svg" alt="RIGGUARD — identity verification for FiveM communities." width="100%" />
+| Stage | Reads | Flags |
+|---|---|---|
+| PE structure | DOS/NT headers, section table, entry point, import directory, overlay, PDB path | packer sections (UPX, Themida, VMProtect), entropy > 7.4, entry-point anomalies, appended payloads |
+| Import surface | resolved import names per module | `WriteProcessMemory`, `CreateRemoteThread`, `VirtualAllocEx`, `QueueUserAPC`, `NtMapViewOfSection`, `SetWindowsHookEx` |
+| Process table | image path, signer, parent, staging directories | binaries running from `%TEMP%` / `%APPDATA%`, unsigned overlays, FiveM plugin sideloads |
+| In-memory | `VirtualQueryEx` + `ReadProcessMemory` across the game's committed regions | injected regions, manual maps, foreign modules |
+| Execution history | Prefetch, UserAssist, Shimcache, Amcache, BAM, SRUM, USN journal, MFT index, LNK, USB, recycle bin | what ran, when, from where — survives file deletion |
+| Filesystem | drive roots, staging dirs, FiveM data / plugins / logs / dumps, ZIP archives, alternate data streams, file tails | loader drops, archived cheats, hidden streams |
+| Runtime | TCP table, DNS cache, Defender posture, cleared event logs | beaconing, AV disabled, log tampering |
+| Consensus | SHA-256 only, resolved server-side | multi-engine verdict on the hash — the file never leaves the machine |
+
+Signed Microsoft and vendor binaries short-circuit the static heuristics. Indicators are
+stored XOR-`0x5A`, hot rules arrive server-signed, and the report goes out HMAC-signed.
+
+<div align="center">
 
 [rigguard.onrender.com](https://rigguard.onrender.com)
 
