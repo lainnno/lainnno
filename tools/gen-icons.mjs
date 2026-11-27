@@ -108,8 +108,8 @@ function titlebar(w, label, file) {
   <rect x="1" y="1" width="${w - 2}" height="15" rx="5" fill="url(#sh)"/>
   <text x="14" y="22" font-family="Tahoma, Verdana, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">${label}</text>
   <g stroke="#FFFFFF" stroke-opacity="0.55" fill="none">
-    <rect x="${w - 44}" y="13" width="9" height="9"/>
-    <path d="M${w - 48} 22h9" stroke-width="2"/>
+    <rect x="${w - 58}" y="13" width="9" height="9"/>
+    <path d="M${w - 38} 22h9" stroke-width="2"/>
   </g>
   <g>
     <rect x="${w - 83}" y="8" width="19" height="19" rx="3" fill="#E85D4A" stroke="#F3B0A4"/>
