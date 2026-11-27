@@ -16,36 +16,23 @@ have to survive contact with real users.
 
 <br/>
 
-<h3 align="center">Tech Stack</h3>
+<div align="center">
+  <img src="./assets/stack-titlebar.svg" alt="Tech Stack" width="720" />
+</div>
 
 <div align="center">
+  <img src="./assets/icons/cplusplus.svg" width="64" alt="C++" />&nbsp;&nbsp;<img src="./assets/icons/python.svg" width="64" alt="Python" />&nbsp;&nbsp;<img src="./assets/icons/typescript.svg" width="64" alt="TypeScript" />&nbsp;&nbsp;<img src="./assets/icons/javascript.svg" width="64" alt="JavaScript" />&nbsp;&nbsp;<img src="./assets/icons/nextdotjs.svg" width="64" alt="Next.js" />&nbsp;&nbsp;<img src="./assets/icons/react.svg" width="64" alt="React" />
 
-<img src="https://img.shields.io/badge/-C%2B%2B-0A0A0C?style=for-the-badge&logo=cplusplus&logoColor=E8FF00" alt="C++" />
-<img src="https://img.shields.io/badge/-Python-0A0A0C?style=for-the-badge&logo=python&logoColor=E8FF00" alt="Python" />
-<img src="https://img.shields.io/badge/-TypeScript-0A0A0C?style=for-the-badge&logo=typescript&logoColor=E8FF00" alt="TypeScript" />
-<img src="https://img.shields.io/badge/-JavaScript-0A0A0C?style=for-the-badge&logo=javascript&logoColor=E8FF00" alt="JavaScript" />
-<img src="https://img.shields.io/badge/-Next.js-0A0A0C?style=for-the-badge&logo=nextdotjs&logoColor=E8FF00" alt="Next.js" />
-<img src="https://img.shields.io/badge/-React-0A0A0C?style=for-the-badge&logo=react&logoColor=E8FF00" alt="React" />
+  <img src="./assets/icons/nodedotjs.svg" width="64" alt="Node.js" />&nbsp;&nbsp;<img src="./assets/icons/tailwindcss.svg" width="64" alt="Tailwind CSS" />&nbsp;&nbsp;<img src="./assets/icons/docker.svg" width="64" alt="Docker" />&nbsp;&nbsp;<img src="./assets/icons/linux.svg" width="64" alt="Linux" />&nbsp;&nbsp;<img src="./assets/icons/cmake.svg" width="64" alt="CMake" />&nbsp;&nbsp;<img src="./assets/icons/git.svg" width="64" alt="Git" />
 
-<img src="https://img.shields.io/badge/-Node.js-0A0A0C?style=for-the-badge&logo=nodedotjs&logoColor=E8FF00" alt="Node.js" />
-<img src="https://img.shields.io/badge/-Tailwind-0A0A0C?style=for-the-badge&logo=tailwindcss&logoColor=E8FF00" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/-Docker-0A0A0C?style=for-the-badge&logo=docker&logoColor=E8FF00" alt="Docker" />
-<img src="https://img.shields.io/badge/-Linux-0A0A0C?style=for-the-badge&logo=linux&logoColor=E8FF00" alt="Linux" />
-<img src="https://img.shields.io/badge/-CMake-0A0A0C?style=for-the-badge&logo=cmake&logoColor=E8FF00" alt="CMake" />
-<img src="https://img.shields.io/badge/-Git-0A0A0C?style=for-the-badge&logo=git&logoColor=E8FF00" alt="Git" />
-
-<img src="https://img.shields.io/badge/-Win32-0A0A0C?style=for-the-badge&logo=windowsterminal&logoColor=E8FF00" alt="Win32" />
-<img src="https://img.shields.io/badge/-Direct3D%2011-0A0A0C?style=for-the-badge&logo=direct3d&logoColor=E8FF00" alt="Direct3D 11" />
-<img src="https://img.shields.io/badge/-Lua-0A0A0C?style=for-the-badge&logo=lua&logoColor=E8FF00" alt="Lua" />
-<img src="https://img.shields.io/badge/-PostgreSQL-0A0A0C?style=for-the-badge&logo=postgresql&logoColor=E8FF00" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/-Redis-0A0A0C?style=for-the-badge&logo=redis&logoColor=E8FF00" alt="Redis" />
-<img src="https://img.shields.io/badge/-PowerShell-0A0A0C?style=for-the-badge&logo=powershell&logoColor=E8FF00" alt="PowerShell" />
-
+  <img src="./assets/icons/windowsterminal.svg" width="64" alt="Win32" />&nbsp;&nbsp;<img src="./assets/icons/powershell.svg" width="64" alt="PowerShell" />&nbsp;&nbsp;<img src="./assets/icons/lua.svg" width="64" alt="Lua" />&nbsp;&nbsp;<img src="./assets/icons/postgresql.svg" width="64" alt="PostgreSQL" />&nbsp;&nbsp;<img src="./assets/icons/redis.svg" width="64" alt="Redis" />&nbsp;&nbsp;<img src="./assets/icons/gnubash.svg" width="64" alt="Bash" />
 </div>
 
 <br/>
 
-<h3 align="center">Numbers</h3>
+<div align="center">
+  <img src="./assets/numbers-titlebar.svg" alt="Numbers" width="720" />
+</div>
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=lainnno&show_icons=true&hide_border=true&bg_color=0A0A0C&title_color=E8FF00&icon_color=E8FF00&text_color=D4D4D8&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
@@ -54,7 +41,9 @@ have to survive contact with real users.
 
 <br/>
 
-<h3 align="center">Currently Building</h3>
+<div align="center">
+  <img src="./assets/building-titlebar.svg" alt="Currently Building" width="720" />
+</div>
 
 <div align="center">
 
@@ -70,7 +59,9 @@ submitted binary — public detections only, file contents never leave the serve
 
 <br/>
 
-<h3 align="center">Operating Principles</h3>
+<div align="center">
+  <img src="./assets/principles-titlebar.svg" alt="Operating Principles" width="720" />
+</div>
 
 <div align="center">
 

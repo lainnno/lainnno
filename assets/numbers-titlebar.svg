@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="34" viewBox="0 0 720 34" role="img" aria-label="Numbers">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5AA6FF"/>
+      <stop offset="0.45" stop-color="#2372E0"/>
+      <stop offset="0.5" stop-color="#0B57C2"/>
+      <stop offset="1" stop-color="#08439B"/>
+    </linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="720" height="34" rx="6" fill="url(#tb)" stroke="#052E6E"/>
+  <rect x="1" y="1" width="718" height="15" rx="5" fill="url(#sh)"/>
+  <text x="14" y="22" font-family="Tahoma, Verdana, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Numbers</text>
+  <g stroke="#FFFFFF" stroke-opacity="0.55" fill="none">
+    <rect x="676" y="13" width="9" height="9"/>
+    <path d="M672 22h9" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="637" y="8" width="19" height="19" rx="3" fill="#E85D4A" stroke="#F3B0A4"/>
+    <path d="M642 13l9 9M651 13l-9 9" stroke="#FFFFFF" stroke-width="1.8"/>
+  </g>
+</svg>
