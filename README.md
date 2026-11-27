@@ -31,12 +31,7 @@ have to survive contact with real users.
 <br/>
 
 <div align="center">
-  <img src="./assets/numbers-titlebar.svg" alt="Numbers" width="720" />
-</div>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lainnno&show_icons=true&hide_border=true&bg_color=0A0A0C&title_color=E8FF00&icon_color=E8FF00&text_color=D4D4D8&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=lainnno&theme=dark&hide_border=true&background=0A0A0C&stroke=1C1C20&ring=E8FF00&fire=E8FF00&currStreakNum=E8FF00&sideNums=D4D4D8&currStreakLabel=E8FF00&sideLabels=71717A&dates=52525B" alt="Commit streak" />
+  <img src="./assets/system-window.svg" alt="System properties" width="720" />
 </div>
 
 <br/>
