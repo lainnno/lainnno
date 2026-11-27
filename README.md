@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Lain — C++20, Python, Win32/D3D11, Next.js" width="100%" />
+  <img src="./assets/banner.gif" alt="Lain — C++20, Python, Win32/D3D11, Next.js" width="100%" />
 </div>
 
 <br/>
