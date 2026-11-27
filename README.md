@@ -5,13 +5,7 @@
 <br/>
 
 <div align="center">
-
-### Native tooling, game systems, and the services around them.
-
-I write C++ that has to survive contact with a real machine — IMGUI/D3D11 interfaces,
-process and driver introspection, signed Windows builds — and TypeScript services that
-have to survive contact with real users.
-
+  <img src="./assets/pixel-intro.svg" alt="Native tooling, game systems, and the services around them." width="100%" />
 </div>
 
 <br/>
@@ -42,11 +36,7 @@ have to survive contact with real users.
 
 <div align="center">
 
-**RIGGUARD** — identity verification for FiveM communities.
-
-A Next.js staff console over Discord OAuth2, paired with a signed C++ Windows checker.
-Risk-scored player profiles, single-use verification PINs, and engine consensus on every
-submitted binary — public detections only, file contents never leave the server.
+<img src="./assets/pixel-project.svg" alt="RIGGUARD — identity verification for FiveM communities." width="100%" />
 
 [rigguard.onrender.com](https://rigguard.onrender.com)
 
